@@ -25,7 +25,7 @@
 
 | 软件 | 平台 | 最新下载直链 |
 | --- | --- | --- |
-| TikToh | HarmonyOS | [TikToh-0.5.5-unsigned.hap](https://github.com/DUDUXXR2/tiktoh/releases/download/v0.5.5/TikToh-0.5.5-unsigned.hap) |
+| TikToh | HarmonyOS | [TikToh-0.5.6-unsigned.app.hap](https://github.com/DUDUXXR2/tiktoh/releases/download/v0.5.6/TikToh-0.5.6-unsigned.app.hap) |
 | 轻启商店 | HarmonyOS | [quietstart-installer-0.5.5-unsigned.hap](https://github.com/thx853068675-dev/QSStore/releases/download/v0.5.5/quietstart-installer-0.5.5-unsigned.hap) |
 | 小白调试助手 | Windows | [hap_installer-Windows-3.1.0.zip](https://github.com/likuai2010/auto-installer/releases/download/3.1.0/hap_installer-Windows-3.1.0.zip) |
 | 小白调试助手 | macOS | [hap_installer-Mac-3.1.0.zip](https://github.com/likuai2010/auto-installer/releases/download/3.1.0/hap_installer-Mac-3.1.0.zip) |
