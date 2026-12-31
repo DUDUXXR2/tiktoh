@@ -25,16 +25,16 @@
 
 | 软件 | 平台 | 最新下载直链 |
 | --- | --- | --- |
-| TikToh | HarmonyOS | [TikToh-0.5.6-unsigned.hap](https://github.com/DUDUXXR2/tiktoh/releases/download/v0.5.6/TikToh-0.5.6-unsigned.hap) |
+| TikToh | HarmonyOS | [TikToh-0.5.7-unsigned.hap](https://github.com/DUDUXXR2/tiktoh/releases/download/v0.5.7/TikToh-0.5.7-unsigned.hap) |
 | 轻启商店 | HarmonyOS | [quietstart-installer-0.5.5-unsigned.hap](https://github.com/thx853068675-dev/QSStore/releases/download/v0.5.5/quietstart-installer-0.5.5-unsigned.hap) |
 | 小白调试助手 | Windows | [hap_installer-Windows-3.1.0.zip](https://github.com/likuai2010/auto-installer/releases/download/3.1.0/hap_installer-Windows-3.1.0.zip) |
 | 小白调试助手 | macOS | [hap_installer-Mac-3.1.0.zip](https://github.com/likuai2010/auto-installer/releases/download/3.1.0/hap_installer-Mac-3.1.0.zip) |
 | 小白调试助手 | Android（最近有 APK 的稳定版本） | [hap_instaler-android-2.5.0.apk](https://github.com/likuai2010/auto-installer/releases/download/2.5.0/hap_instaler-android-2.5.0.apk) |
-| HoKit | Windows x64 | [HoKit-win-x64-2.2.0.exe](https://github.com/yabi-zzh/HoKit/releases/download/v2.2.0/HoKit-win-x64-2.2.0.exe) |
-| HoKit | macOS Apple 芯片（arm64） | [HoKit-mac-arm64-2.2.0.dmg](https://github.com/yabi-zzh/HoKit/releases/download/v2.2.0/HoKit-mac-arm64-2.2.0.dmg) |
-| HoKit | macOS Intel（x64） | [HoKit-mac-x64-2.2.0.dmg](https://github.com/yabi-zzh/HoKit/releases/download/v2.2.0/HoKit-mac-x64-2.2.0.dmg) |
-| HoKit | Linux x86_64（AppImage） | [HoKit-linux-x86_64-2.2.0.AppImage](https://github.com/yabi-zzh/HoKit/releases/download/v2.2.0/HoKit-linux-x86_64-2.2.0.AppImage) |
-| HoKit | Linux amd64（Debian/Ubuntu） | [HoKit-linux-amd64-2.2.0.deb](https://github.com/yabi-zzh/HoKit/releases/download/v2.2.0/HoKit-linux-amd64-2.2.0.deb) |
+| HoKit | Windows x64 | [HoKit-win-x64-2.2.2.exe](https://github.com/yabi-zzh/HoKit/releases/download/v2.2.2/HoKit-win-x64-2.2.2.exe) |
+| HoKit | macOS Apple 芯片（arm64） | [HoKit-mac-arm64-2.2.2.dmg](https://github.com/yabi-zzh/HoKit/releases/download/v2.2.2/HoKit-mac-arm64-2.2.2.dmg) |
+| HoKit | macOS Intel（x64） | [HoKit-mac-x64-2.2.2.dmg](https://github.com/yabi-zzh/HoKit/releases/download/v2.2.2/HoKit-mac-x64-2.2.2.dmg) |
+| HoKit | Linux x86_64（AppImage） | [HoKit-linux-x86_64-2.2.2.AppImage](https://github.com/yabi-zzh/HoKit/releases/download/v2.2.2/HoKit-linux-x86_64-2.2.2.AppImage) |
+| HoKit | Linux amd64（Debian/Ubuntu） | [HoKit-linux-amd64-2.2.2.deb](https://github.com/yabi-zzh/HoKit/releases/download/v2.2.2/HoKit-linux-amd64-2.2.2.deb) |
 
 <!-- END RELEASE DOWNLOADS -->
 
